@@ -3,159 +3,137 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>YUMRAM — free, honest PC care for Windows | BMJ Software</title>
-<meta name="description" content="YUMRAM keeps your Windows PC fast: it keeps RAM free, checks your PC's health, cleans up disk space and uninstalls programs completely. Free, open source, no ads, no tracking.">
+<title>BMJ Software: fast, clean, smart software</title>
+<meta name="description" content="BMJ Software is an independent software studio. We make YUMRAM, free and honest PC care for Windows, and MANTIS Studio, a writing studio for long-form fiction.">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/favicon-180.png">
 <link rel="canonical" href="https://bmjsoftware.github.io/">
-<meta property="og:title" content="YUMRAM — free, honest PC care for Windows">
-<meta property="og:description" content="Keeps RAM free, health check, cleanup, uninstaller and security scan. Open source, no ads, no tracking.">
-<meta property="og:image" content="https://bmjsoftware.github.io/assets/social-preview.png">
+<meta property="og:title" content="BMJ Software: fast, clean, smart software">
+<meta property="og:description" content="Makers of YUMRAM (free PC care for Windows) and MANTIS Studio (a writing studio for fiction).">
+<meta property="og:image" content="https://bmjsoftware.github.io/assets/bmj-banner.jpg">
 <meta property="og:url" content="https://bmjsoftware.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"YUMRAM","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://www.gnu.org/licenses/gpl-3.0.html","author":{"@type":"Organization","name":"BMJ Software","url":"https://bmjsoftware.github.io/"},"downloadUrl":"https://github.com/bmjsoftware/YumRam/releases/latest"}
+{"@context":"https://schema.org","@type":"Organization","name":"BMJ Software","url":"https://bmjsoftware.github.io/","logo":"https://bmjsoftware.github.io/assets/bmj-logo.jpg","email":"bmjsoftware@gmail.com","sameAs":["https://github.com/bmjsoftware","https://dev.to/bigmanjer"]}
 </script>
+<style>
+  .company-hero{padding:72px 0 56px;background:radial-gradient(900px 480px at 70% 20%,rgba(91,107,255,.20),transparent 60%)}
+  .company-hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .company-hero img{border-radius:20px;box-shadow:0 30px 80px rgba(59,130,255,.22)}
+  .products{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .product{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .product img{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+  .product .body{padding:22px;flex:1;display:flex;flex-direction:column}
+  .product h3{margin:0 0 6px;font-size:24px}
+  .product p{color:var(--muted);margin:0 0 18px;flex:1}
+  .tag{display:inline-block;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--cyan);margin-bottom:6px}
+  .mantis .tag{color:#7CFF6B}
+  .mantis .btn-primary{background:linear-gradient(135deg,#16A34A,#22C55E)}
+  @media (max-width:860px){.company-hero .wrap,.products{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
 <nav class="nav"><div class="wrap">
-  <a class="brand" href="#top"><img src="assets/bmj-logo.jpg" alt="">BMJ <span>Software</span></a>
+  <a class="brand" href="./"><img src="assets/bmj-logo.jpg" alt="">BMJ <span>Software</span></a>
   <ul>
-    <li><a href="#features">Features</a></li>
+    <li><a href="#products">Products</a></li>
     <li class="hide-sm"><a href="#story">Our story</a></li>
-    <li class="hide-sm"><a href="#honest">Why YUMRAM</a></li>
-    <li class="hide-sm"><a href="privacy.html">Privacy</a></li>
+    <li class="hide-sm"><a href="press.html">Press</a></li>
     <li><a href="#support">Support us</a></li>
   </ul>
 </div></nav>
 
-<header class="hero" id="top"><div class="wrap">
+<header class="company-hero"><div class="wrap">
   <div>
-    <span class="eyebrow">Free · Open source · Windows 10 &amp; 11</span>
-    <h1>Your PC, fast again.<br><em>Honestly.</em></h1>
-    <p class="lead"><b>YUMRAM</b> keeps your RAM free and your CPU fair, checks your PC's health, cleans up disk space and removes programs completely. No ads, no account, no tracking, and no fake numbers.</p>
+    <span class="eyebrow">Independent software studio</span>
+    <h1>Fast. Clean.<br><em>Smart software.</em></h1>
+    <p class="lead">BMJ Software makes tools that respect people: honest about what they do, explained in plain words, and free of ads, tricks and tracking.</p>
     <div class="ctas">
-      <a class="btn btn-primary" href="https://github.com/bmjsoftware/YumRam/releases/latest">⬇ Download YUMRAM</a>
-      <a class="btn btn-ghost" href="https://github.com/bmjsoftware/YumRam">View the source</a>
+      <a class="btn btn-primary" href="#products">See our software</a>
+      <a class="btn btn-ghost" href="https://github.com/bmjsoftware">GitHub</a>
     </div>
-    <p class="small">Installer or zip · for Windows 10 and 11 · GPL-3.0 open source.</p>
   </div>
-  <div class="hero-img"><img src="assets/shots/Overview.png" alt="YUMRAM Overview page: RAM and CPU rings, usage graph and one-click reclaim" width="1440" height="860"></div>
+  <div><img src="assets/bmj-logo.jpg" alt="BMJ Software neon cube logo" width="1024" height="1024" style="max-width:420px;width:100%;height:auto;margin-left:auto"></div>
 </div></header>
 
-<section id="story" class="alt"><div class="wrap story">
-  <span class="eyebrow">Why I made YUMRAM</span>
-  <h2>I built it for my wife 💜</h2>
-  <p class="sub">She isn't a "computer person", and she shouldn't have to be. When her PC got slow she'd open Task Manager and find a wall of strange names: <i>What is this? Why is it running? Is it safe?</i> Nobody gave her a straight answer, and the "PC cleaner" apps she found either scared her with fake warnings or wanted a subscription.</p>
-  <p class="sub">So I made something to keep her PC clean, fast and safe, and to <b>explain everything in plain words</b>, as best it knows: what each program and service is, why it's running, and whether it's safe to touch. Nobody who isn't into computers should have to worry about theirs.</p>
-  <p class="small">YUMRAM stands for <b>Y</b>ume's <b>U</b>ltimate <b>M</b>achine <b>R</b>escue <b>A</b>nd <b>M</b>aintenance. · BigManJer, founder of BMJ Software</p>
+<section id="products" class="alt"><div class="wrap">
+  <h2>Our software</h2>
+  <p class="sub">Two products, one standard: they do exactly what they say.</p>
+  <div class="products">
+    <div class="product">
+      <img src="assets/shots/Overview.png" alt="YUMRAM overview screen" loading="lazy">
+      <div class="body">
+        <span class="tag">Windows · Free · Open source</span>
+        <h3>YUMRAM</h3>
+        <p>Honest PC care for Windows. Keeps memory free, checks your PC's health, cleans up disk space, removes programs completely, and explains every program and service in plain words.</p>
+        <div><a class="btn btn-primary" href="yumram/">Learn more</a> <a class="btn btn-ghost" href="https://github.com/bmjsoftware/YumRam/releases/latest">Download</a></div>
+      </div>
+    </div>
+    <div class="product mantis">
+      <img src="assets/mantis/mantis_banner_dark.png" alt="MANTIS Studio banner" loading="lazy">
+      <div class="body">
+        <span class="tag">Writing · Web &amp; local</span>
+        <h3>MANTIS Studio</h3>
+        <p>A writing studio for long-form fiction. Outline, draft and keep your characters, places and lore consistent in one World Bible, with optional AI help.</p>
+        <div><a class="btn btn-primary" href="mantis/">Learn more</a> <a class="btn btn-ghost" href="https://mantis-studio-lac.vercel.app">Open the app</a></div>
+      </div>
+    </div>
+  </div>
 </div></section>
 
-<section id="features"><div class="wrap">
-  <h2>Everything your PC needs. Nothing it doesn't.</h2>
-  <p class="sub">One app instead of five. Each tool explains what it's doing in plain words before it does it.</p>
+<section id="story"><div class="wrap story">
+  <span class="eyebrow">How BMJ Software started</span>
+  <h2>It started with my wife's PC 💜</h2>
+  <p class="sub">She isn't a "computer person", and she shouldn't have to be. When her PC got slow she'd open Task Manager and find a wall of strange names: <i>What is this? Why is it running? Is it safe?</i> The "cleaner" apps she found either scared her with fake warnings or wanted a subscription.</p>
+  <p class="sub">So I built YUMRAM to keep her PC clean, fast and safe, and to explain everything in plain words. That became the rule for everything BMJ Software makes: <b>software should make people feel in control, not worried.</b></p>
+  <p class="small">BigManJer, founder of BMJ Software</p>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>What we stand for</h2>
   <div class="grid">
-    <div class="card"><div class="icon">🧠</div><h3>RAM that stays free</h3><p>Pick how much memory should stay available. YUMRAM keeps it there by trimming only idle programs, never your game or what you're using.</p></div>
-    <div class="card"><div class="icon">❤️‍🩹</div><h3>One-click health check</h3><p>Drives, battery wear, temperatures, startup load and Windows settings, scored and explained.</p></div>
-    <div class="card"><div class="icon">🧹</div><h3>Disk cleanup</h3><p>Finds junk, caches and duplicates, shows you the list first, and never touches your documents.</p></div>
-    <div class="card"><div class="icon">🗑️</div><h3>Uninstaller</h3><p>Removes programs and the leftovers they leave behind, and tells you what each program is before you remove it.</p></div>
-    <div class="card"><div class="icon">🛡️</div><h3>Security</h3><p>Built-in ClamAV scanning, browser extension audit and privacy checks. Open-source protection you can verify.</p></div>
-    <div class="card"><div class="icon">🎮</div><h3>Game-aware CPU care</h3><p>Gives your game or app the CPU first and keeps background programs from stealing frames.</p></div>
+    <div class="card"><div class="icon">🔍</div><h3>Honest</h3><p>We only claim what we can measure. No fake numbers, no scare tactics.</p></div>
+    <div class="card"><div class="icon">🗣️</div><h3>Plain words</h3><p>Our software explains itself, so you never have to guess what it's doing.</p></div>
+    <div class="card"><div class="icon">🔒</div><h3>Private</h3><p>No ads, no tracking, no selling data. Read our <a href="privacy.html">privacy policy</a>.</p></div>
   </div>
-</div></section>
-
-<section class="alt"><div class="wrap">
-  <h2>See it in action</h2>
-  <p class="sub">Real screenshots from the current version.</p>
-  <div class="shots">
-    <figure class="shot"><img loading="lazy" src="assets/shots/HealthCheck.png" alt="Health check page"><figcaption><b>Health check</b>: your PC's score and what to fix first.</figcaption></figure>
-    <figure class="shot"><img loading="lazy" src="assets/shots/DiskCleanup.png" alt="Disk cleanup page"><figcaption><b>Disk cleanup</b>: see exactly what will be removed.</figcaption></figure>
-    <figure class="shot"><img loading="lazy" src="assets/shots/Uninstaller.png" alt="Uninstaller page"><figcaption><b>Uninstaller</b>: every program explained, leftovers cleaned.</figcaption></figure>
-    <figure class="shot"><img loading="lazy" src="assets/shots/Security.png" alt="Security page"><figcaption><b>Security</b>: ClamAV scan, extensions and privacy checks.</figcaption></figure>
-  </div>
-</div></section>
-
-<section id="honest"><div class="wrap">
-  <h2>Why YUMRAM is different</h2>
-  <p class="sub">Most "PC boosters" flush your memory, show a big number and ask for money. We think you deserve better.</p>
-  <div class="compare-wrap"><table class="compare">
-    <tr><th></th><th>YUMRAM</th><th>Typical "PC booster"</th></tr>
-    <tr><td>Price</td><td>Free</td><td>Free trial, then subscription</td></tr>
-    <tr><td>Results</td><td>Measured: the RAM Windows really gave back</td><td>Big numbers that don't help</td></tr>
-    <tr><td>Ads &amp; upsells</td><td>None</td><td>Pop-ups and "critical issues"</td></tr>
-    <tr><td>Tracking</td><td>None (<a href="privacy.html">read the privacy policy</a>)</td><td>Usage analytics, often sold</td></tr>
-    <tr><td>Source code</td><td>Public on GitHub (GPL-3.0)</td><td>Closed</td></tr>
-  </table></div>
-</div></section>
-
-<section class="alt"><div class="wrap">
-  <h2>Get YUMRAM</h2>
-  <p class="sub">Download from GitHub, the official home of every release. Each release lists SHA-256 checksums so you can verify the file.</p>
-  <div class="ctas">
-    <a class="btn btn-primary" href="https://github.com/bmjsoftware/YumRam/releases/latest">⬇ Latest release</a>
-    <a class="btn btn-ghost" href="https://github.com/bmjsoftware/YumRam/blob/main/CHANGELOG.md">What's new</a>
-  </div>
-  <p class="small">Windows may show "Windows protected your PC" because the installer isn't code-signed yet (we're working on it). Click <b>More info → Run anyway</b>, or use the zip.</p>
-</div></section>
-
-<section id="faq"><div class="wrap faq">
-  <h2>Frequently asked questions</h2>
-  <details><summary>Is YUMRAM safe to use?</summary><p>YUMRAM never touches Windows core processes, security software, drivers, your game or the window you're using. Memory trimming doesn't close anything: Windows simply loads pages back when a program needs them. Every tool explains what it will do before it does it, and the full source code is public on GitHub.</p></details>
-  <details><summary>Why does Windows say "Windows protected your PC"?</summary><p>That's Microsoft SmartScreen. It appears for new programs that aren't code-signed yet. We're working on code signing. Until then, click <b>More info → Run anyway</b>, or download the zip. You can also check the file with the SHA-256 checksum published on every release (see below).</p></details>
-  <details><summary>Is it really free? How do you make money?</summary><p>Yes. No trial, no ads, no upsells, no "pro" version holding features back. BMJ Software is funded by people who choose to <a href="#support">support us</a>.</p></details>
-  <details><summary>Does YUMRAM collect my data?</summary><p>No. There's no tracking or analytics. Our <a href="privacy.html">privacy policy</a> lists every website YUMRAM contacts (like the update check) and exactly what is sent.</p></details>
-  <details><summary>Will it make my PC faster?</summary><p>If your PC runs low on available memory or a background program steals CPU, yes, and YUMRAM shows you measured results instead of guesses. If your PC already has plenty of free memory, YUMRAM will tell you that too.</p></details>
-  <details><summary>Which Windows versions are supported?</summary><p>Windows 10 and Windows 11.</p></details>
-  <details><summary>How do I uninstall it?</summary><p>Like any other app: <b>Settings → Apps → Installed apps → YUMRAM → Uninstall</b>.</p></details>
-  <details><summary>I found a bug or have an idea. Where do I go?</summary><p>Bugs: <a href="https://github.com/bmjsoftware/YumRam/issues">GitHub Issues</a>. Questions and ideas: <a href="https://github.com/bmjsoftware/YumRam/discussions">GitHub Discussions</a>. Or email <a href="mailto:bmjsoftware+yumram@gmail.com">bmjsoftware+yumram@gmail.com</a>.</p></details>
-</div></section>
-
-<section class="alt" id="verify"><div class="wrap">
-  <h2>Verify your download</h2>
-  <p class="sub">Every release lists a SHA-256 checksum in <code>SHA256SUMS.txt</code>. To check your file, open PowerShell in your Downloads folder and run:</p>
-  <p><span class="cmd">Get-FileHash .\YUMRAM-Setup-x.y.z.exe -Algorithm SHA256</span></p>
-  <p class="small">The result must match the line for that file on the <a href="https://github.com/bmjsoftware/YumRam/releases/latest">release page</a>. If it doesn't, don't run it, and please tell us.</p>
 </div></section>
 
 <section id="support"><div class="wrap support">
   <div>
-    <h2>Keep YUMRAM free 💜</h2>
-    <p class="sub">YUMRAM is made by BMJ Software, a small independent studio. There are no ads and no data to sell, so the only thing that keeps it going is people like you.</p>
-    <p class="sub" style="margin-top:-18px">Every dollar goes straight into YUMRAM, in this order:</p>
+    <h2>Support BMJ Software 💜</h2>
+    <p class="sub">We're a small independent studio with no ads and no data to sell. Every donation goes straight into our software, in this order:</p>
     <ol class="goals">
-      <li><b>Goal 1, $20: our own domain.</b> A proper home for YUMRAM instead of a github.io address.</li>
-      <li><b>Goal 2: code signing.</b> So Windows stops showing "Windows protected your PC" to new users.</li>
+      <li><b>Goal 1, $20: our own domain.</b> A proper home instead of a github.io address.</li>
+      <li><b>Goal 2: code signing.</b> So Windows stops showing "Windows protected your PC" to new YUMRAM users.</li>
       <li><b>Then:</b> new features, and keeping everything free.</li>
     </ol>
   </div>
   <div class="card">
-    <h3>Support BMJ Software</h3>
+    <h3>Donate</h3>
     <p>Goal 1: <b>$0 of $20</b> raised. Any amount helps!</p>
     <div class="goalbar"><span style="width:0%"></span></div><br>
     <a class="btn btn-heart" href="https://paypal.me/bmjsoftware">💜 PayPal</a>
     <a class="btn btn-heart" href="https://donatr.ee/bigmanjer">More ways to give</a>
-    <p class="small">Can't donate? A ⭐ on <a href="https://github.com/bmjsoftware/YumRam">GitHub</a> or telling a friend helps just as much.</p>
+    <p class="small">Can't donate? A ⭐ on <a href="https://github.com/bmjsoftware">GitHub</a> or telling a friend helps just as much.</p>
   </div>
 </div></section>
 
-<section class="alt" id="about"><div class="wrap">
-  <h2>About BMJ Software</h2>
-  <p class="sub">We make fast, clean, smart software, the kind we'd want on our own PCs. Our projects: <a href="https://github.com/bmjsoftware/YumRam">YUMRAM</a> and <a href="https://github.com/bmjsoftware/Mantis-Studio">Mantis Studio</a>.</p>
+<section class="alt" id="contact"><div class="wrap">
+  <h2>Contact</h2>
   <div class="grid">
-    <div class="card"><h3>💬 Help &amp; bugs</h3><p><a href="https://github.com/bmjsoftware/YumRam/issues">GitHub issues</a> or <a href="mailto:bmjsoftware+yumram@gmail.com">bmjsoftware+yumram@gmail.com</a></p></div>
+    <div class="card"><h3>💬 YUMRAM help &amp; bugs</h3><p><a href="https://github.com/bmjsoftware/YumRam/issues">GitHub issues</a> or <a href="mailto:bmjsoftware+yumram@gmail.com">bmjsoftware+yumram@gmail.com</a></p></div>
     <div class="card"><h3>🔒 Security</h3><p>Report privately to <a href="mailto:bmjsoftware+security@gmail.com">bmjsoftware+security@gmail.com</a></p></div>
-    <div class="card"><h3>✉️ Business</h3><p><a href="mailto:bmjsoftware@gmail.com">bmjsoftware@gmail.com</a></p></div>
+    <div class="card"><h3>✉️ Business &amp; press</h3><p><a href="mailto:bmjsoftware@gmail.com">bmjsoftware@gmail.com</a> · <a href="press.html">Press kit</a></p></div>
   </div>
 </div></section>
 
 <footer><div class="wrap">
-  <span>© 2026 BMJ Software · YUMRAM is free software under the GNU GPL v3 or later.</span>
-  <span><a href="#faq">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="press.html">Press kit</a> · <a href="https://github.com/bmjsoftware">GitHub</a> · <a href="mailto:bmjsoftware@gmail.com">Contact</a></span>
+  <span>© 2026 BMJ Software</span>
+  <span><a href="yumram/">YUMRAM</a> · <a href="mantis/">MANTIS Studio</a> · <a href="privacy.html">Privacy</a> · <a href="press.html">Press kit</a> · <a href="https://github.com/bmjsoftware">GitHub</a></span>
 </div></footer>
-
 </body>
 </html>
