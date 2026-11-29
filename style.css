@@ -115,3 +115,10 @@ footer a{color:var(--muted)}
 .faq summary::after{content:"+";float:right;color:var(--cyan);font-weight:800}
 .faq details[open] summary::after{content:"–"}
 .faq details p{margin:0 0 16px;color:var(--muted)}
+
+/* donation goals */
+.goals{color:var(--muted);font-size:17px;padding-left:22px;margin:0}
+.goals li{margin:8px 0}
+.goals b{color:var(--text)}
+.goalbar{height:10px;background:#1a2550;border-radius:99px;overflow:hidden;margin:8px 0 4px}
+.goalbar span{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),var(--violet))}
