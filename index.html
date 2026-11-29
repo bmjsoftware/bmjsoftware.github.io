@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>YUMRAM — free, honest PC care for Windows | BMJ Software</title>
 <meta name="description" content="YUMRAM keeps your Windows PC fast: it keeps RAM free, checks your PC's health, cleans up disk space and uninstalls programs completely. Free, open source, no ads, no tracking.">
-<link rel="icon" href="assets/bmj-logo.jpg">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
 <link rel="canonical" href="https://bmjsoftware.github.io/">
 <meta property="og:title" content="YUMRAM — free, honest PC care for Windows">
 <meta property="og:description" content="Keeps RAM free, health check, cleanup, uninstaller and security scan. Open source, no ads, no tracking.">
@@ -101,6 +102,25 @@
   <p class="small">Windows may show "Windows protected your PC" because the installer isn't code-signed yet (we're working on it). Click <b>More info → Run anyway</b>, or use the zip.</p>
 </div></section>
 
+<section id="faq"><div class="wrap faq">
+  <h2>Frequently asked questions</h2>
+  <details><summary>Is YUMRAM safe to use?</summary><p>YUMRAM never touches Windows core processes, security software, drivers, your game or the window you're using. Memory trimming doesn't close anything: Windows simply loads pages back when a program needs them. Every tool explains what it will do before it does it, and the full source code is public on GitHub.</p></details>
+  <details><summary>Why does Windows say "Windows protected your PC"?</summary><p>That's Microsoft SmartScreen. It appears for new programs that aren't code-signed yet. We're working on code signing. Until then, click <b>More info → Run anyway</b>, or download the zip. You can also check the file with the SHA-256 checksum published on every release (see below).</p></details>
+  <details><summary>Is it really free? How do you make money?</summary><p>Yes. No trial, no ads, no upsells, no "pro" version holding features back. BMJ Software is funded by people who choose to <a href="#support">support us</a>.</p></details>
+  <details><summary>Does YUMRAM collect my data?</summary><p>No. There's no tracking or analytics. Our <a href="privacy.html">privacy policy</a> lists every website YUMRAM contacts (like the update check) and exactly what is sent.</p></details>
+  <details><summary>Will it make my PC faster?</summary><p>If your PC runs low on available memory or a background program steals CPU, yes, and YUMRAM shows you measured results instead of guesses. If your PC already has plenty of free memory, YUMRAM will tell you that too.</p></details>
+  <details><summary>Which Windows versions are supported?</summary><p>Windows 10 and Windows 11.</p></details>
+  <details><summary>How do I uninstall it?</summary><p>Like any other app: <b>Settings → Apps → Installed apps → YUMRAM → Uninstall</b>.</p></details>
+  <details><summary>I found a bug or have an idea. Where do I go?</summary><p>Bugs: <a href="https://github.com/bmjsoftware/YumRam/issues">GitHub Issues</a>. Questions and ideas: <a href="https://github.com/bmjsoftware/YumRam/discussions">GitHub Discussions</a>. Or email <a href="mailto:bmjsoftware+yumram@gmail.com">bmjsoftware+yumram@gmail.com</a>.</p></details>
+</div></section>
+
+<section class="alt" id="verify"><div class="wrap">
+  <h2>Verify your download</h2>
+  <p class="sub">Every release lists a SHA-256 checksum in <code>SHA256SUMS.txt</code>. To check your file, open PowerShell in your Downloads folder and run:</p>
+  <p><span class="cmd">Get-FileHash .\YUMRAM-Setup-x.y.z.exe -Algorithm SHA256</span></p>
+  <p class="small">The result must match the line for that file on the <a href="https://github.com/bmjsoftware/YumRam/releases/latest">release page</a>. If it doesn't, don't run it, and please tell us.</p>
+</div></section>
+
 <section id="support"><div class="wrap support">
   <div>
     <h2>Keep YUMRAM free 💜</h2>
@@ -128,7 +148,7 @@
 
 <footer><div class="wrap">
   <span>© 2026 BMJ Software · YUMRAM is free software under the GNU GPL v3 or later.</span>
-  <span><a href="privacy.html">Privacy</a> · <a href="https://github.com/bmjsoftware">GitHub</a> · <a href="mailto:bmjsoftware@gmail.com">Contact</a></span>
+  <span><a href="#faq">FAQ</a> · <a href="privacy.html">Privacy</a> · <a href="press.html">Press kit</a> · <a href="https://github.com/bmjsoftware">GitHub</a> · <a href="mailto:bmjsoftware@gmail.com">Contact</a></span>
 </div></footer>
 
 </body>

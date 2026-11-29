@@ -106,3 +106,12 @@ footer a{color:var(--muted)}
 .story{max-width:860px}
 .story .sub{max-width:none}
 .story i{color:#c9d4ff}
+
+/* FAQ */
+.faq{max-width:860px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:0 18px}
+.faq summary{cursor:pointer;padding:16px 0;font-weight:700;font-size:18px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--cyan);font-weight:800}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 16px;color:var(--muted)}
