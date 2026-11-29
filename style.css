@@ -101,3 +101,8 @@ footer a{color:var(--muted)}
   .nav ul{gap:14px;font-size:15px}
   .nav ul li.hide-sm{display:none}
 }
+
+/* founder story */
+.story{max-width:860px}
+.story .sub{max-width:none}
+.story i{color:#c9d4ff}
