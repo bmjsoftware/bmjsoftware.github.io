@@ -18,7 +18,7 @@
 
 <main class="wrap legal">
 <h1>Privacy policy</h1>
-<p class="small">Last updated: December 5, 2026 (YUMRAM 5.27.5) · Applies to YUMRAM and this website.</p>
+<p class="small">Last updated: December 5, 2026 (YUMRAM 5.27.6) · Applies to YUMRAM and this website.</p>
 
 <h2>The short version</h2>
 <ul>
@@ -40,6 +40,7 @@
   <tr><td>YUMRAM threat rules (only if ClamAV is installed, when its virus list updates; switch off in Security → ClamAV → "Use YUMRAM's extra threat rules")</td><td>GitHub (api.github.com, github.com)</td><td>A normal check of the public "threat-db" release on bmjsoftware/YumRam and, if a newer one exists, a download of its rules file (checked against GitHub's SHA-256). Nothing about you.</td></tr>
   <tr><td>VPN check</td><td>Mullvad's public "am I connected" check (am.i.mullvad.net)</td><td>A normal request. That service sees your public IP address, as any website does.</td></tr>
   <tr><td>Your own VPN tunnel (from YUMRAM 5.27.5, Security → VPN, only when you connect)</td><td>The VPN server named in the WireGuard config file you added (from your VPN provider)</td><td>Your internet traffic goes through that tunnel, as with any VPN. YUMRAM doesn't send your config or keys anywhere. After each connect, YUMRAM checks that the internet works by opening a connection to 1.1.1.1 (Cloudflare) and 9.9.9.9 (Quad9) on port 443; no data is sent. Auto-connect on open Wi-Fi works the same way.</td></tr>
+  <tr><td>VPN driver download (from YUMRAM 5.27.6, once per PC, the first time you add a VPN tunnel)</td><td>WireGuard's official download site (download.wireguard.com/wireguard-nt/)</td><td>A plain HTTPS file download of WireGuard's signed driver (about 1 MB), with no account, ID or data about you. YUMRAM reads that folder's list to pick the newest version and uses the driver only if its signature is valid and from WireGuard LLC. It runs inside the admin prompt you already approve to add a tunnel. The config, driver and tunnel program are kept in %ProgramData%\YUMRAM\Vpn (admins only), and the tunnel's state, last handshake time and byte counts in %ProgramData%\YUMRAM\VpnStatus. Each tunnel runs as a Windows service named YumTunnel$&lt;name&gt;. Nothing leaves your PC except the tunnel traffic to your own VPN server.</td></tr>
   <tr><td>"Install WireGuard" (only when you click it)</td><td>Windows Package Manager (winget), official source</td><td>A normal winget install request. The "Get a config" and WireGuard links (account.protonvpn.com/downloads, wireguard.com/install) just open in your browser.</td></tr>
   <tr><td>Defender boost (from YUMRAM 5.27.5, only when you apply it)</td><td>None from YUMRAM</td><td>It changes Microsoft Defender settings on your PC (adware blocking, attack-surface rules, Network protection), with an exact undo. With Network protection on, Windows checks the websites your programs connect to against Microsoft's reputation service, under Microsoft's privacy policy. It doesn't change cloud protection or sample sending.</td></tr>
   <tr><td>YUMRAM Guard (from YUMRAM 5.27.5)</td><td>None</td><td>Guard looks at new programs on your PC locally to warn about suspicious ones. Nothing is uploaded.</td></tr>
