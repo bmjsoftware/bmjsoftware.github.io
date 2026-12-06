@@ -18,7 +18,7 @@
 
 <main class="wrap legal">
 <h1>Privacy policy</h1>
-<p class="small">Last updated: December 5, 2026 (YUMRAM 5.27.4) · Applies to YUMRAM and this website.</p>
+<p class="small">Last updated: December 6, 2026 (YUMRAM 5.27.5) · Applies to YUMRAM and this website.</p>
 
 <h2>The short version</h2>
 <ul>
@@ -39,6 +39,10 @@
   <tr><td>Security scan (ClamAV)</td><td>GitHub (ClamAV releases) and ClamAV's database mirrors</td><td>Downloads of the scanner and its virus definitions.</td></tr>
   <tr><td>YUMRAM threat rules (only if ClamAV is installed, when its virus list updates; switch off in Security → ClamAV → "Use YUMRAM's extra threat rules")</td><td>GitHub (api.github.com, github.com)</td><td>A normal check of the public "threat-db" release on bmjsoftware/YumRam and, if a newer one exists, a download of its rules file (checked against GitHub's SHA-256). Nothing about you.</td></tr>
   <tr><td>VPN check</td><td>Mullvad's public "am I connected" check (am.i.mullvad.net)</td><td>A normal request. That service sees your public IP address, as any website does.</td></tr>
+  <tr><td>Your own VPN tunnel (from YUMRAM 5.27.5, Security → VPN, only when you connect)</td><td>The VPN server named in the WireGuard config file you added (from your VPN provider)</td><td>Your internet traffic goes through that tunnel, as with any VPN. YUMRAM doesn't send your config or keys anywhere. After each connect, YUMRAM checks that the internet works by opening a connection to 1.1.1.1 (Cloudflare) and 9.9.9.9 (Quad9) on port 443; no data is sent. Auto-connect on open Wi-Fi works the same way.</td></tr>
+  <tr><td>"Install WireGuard" (only when you click it)</td><td>Windows Package Manager (winget), official source</td><td>A normal winget install request. The "Get a config" and WireGuard links (account.protonvpn.com/downloads, wireguard.com/install) just open in your browser.</td></tr>
+  <tr><td>Defender boost (from YUMRAM 5.27.5, only when you apply it)</td><td>None from YUMRAM</td><td>It changes Microsoft Defender settings on your PC (adware blocking, attack-surface rules, Network protection), with an exact undo. With Network protection on, Windows checks the websites your programs connect to against Microsoft's reputation service, under Microsoft's privacy policy. It doesn't change cloud protection or sample sending.</td></tr>
+  <tr><td>YUMRAM Guard (from YUMRAM 5.27.5)</td><td>None</td><td>Guard looks at new programs on your PC locally to warn about suspicious ones. Nothing is uploaded.</td></tr>
   <tr><td>BIOS update check (ASUS PCs only, when the Updates page checks drivers and firmware)</td><td>ASUS (www.asus.com support data; dlcdnets.asus.com only if you click "Download BIOS")</td><td>Your PC's model code (for example FA706IC), to look up the newest BIOS. No serial number and nothing about you. ASUS sees your IP address, as with any website. PCs from other makers make no request.</td></tr>
   <tr><td>Identifying a program (Uninstaller, "What's running")</td><td>Bing search and Wikipedia</td><td>The name of the program you asked about, so YUMRAM can explain what it is.</td></tr>
   <tr><td>AI program lookup (Uninstall programs → "Look it up", only when online research is on)</td><td>Pollinations (text.pollinations.ai), free anonymous tier, no account. If it doesn't answer, the Wikipedia lookup runs instead.</td><td>Only the program's name and publisher (for example "Windows Software Development Kit", "Microsoft Corporation"). Nothing about you, your PC or your files, and no ID. Pollinations sees your IP address, as with any website. Answers are saved on your PC for 30 days, so the same program isn't asked about again.</td></tr>
