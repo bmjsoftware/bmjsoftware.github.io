@@ -100,14 +100,14 @@
     <a class="btn btn-primary" href="https://github.com/bmjsoftware/YumRam/releases/latest">⬇ Latest release</a>
     <a class="btn btn-ghost" href="https://github.com/bmjsoftware/YumRam/blob/main/CHANGELOG.md">What's new</a>
   </div>
-  <p class="small">Windows may show "Windows protected your PC" because the installer isn't code-signed yet (we're working on it). Click <b>More info → Run anyway</b>, or use the zip.</p>
+  <p class="small">Windows may show "Windows protected your PC" because YUMRAM is not code-signed yet. Click <b>More info → Run anyway</b>, or use the zip. If Microsoft Defender names a threat instead, don't override it: keep Defender on and tell us the name it shows (<a href="https://github.com/bmjsoftware/YumRam/issues/124">issue 124</a>).</p>
   <p class="small">Use <a href="https://scoop.sh">Scoop</a>? <span class="cmd">scoop bucket add bmjsoftware https://github.com/bmjsoftware/scoop-bucket</span> then <span class="cmd">scoop install bmjsoftware/yumram</span></p>
 </div></section>
 
 <section id="faq"><div class="wrap faq">
   <h2>Frequently asked questions</h2>
   <details><summary>Is YUMRAM safe to use?</summary><p>YUMRAM never touches Windows core processes, security software, drivers, your game or the window you're using. Memory trimming doesn't close anything: Windows simply loads pages back when a program needs them. Every tool explains what it will do before it does it, and the full source code is public on GitHub.</p></details>
-  <details><summary>Why does Windows say "Windows protected your PC"?</summary><p>That's Microsoft SmartScreen. It appears for new programs that aren't code-signed yet. We're working on code signing. Until then, click <b>More info → Run anyway</b>, or download the zip. You can also check the file with the SHA-256 checksum published on every release (see below).</p></details>
+  <details><summary>Why does Windows say "Windows protected your PC"?</summary><p>That's Microsoft SmartScreen. It appears for new programs that aren't code-signed, and YUMRAM is not code-signed yet. Click <b>More info → Run anyway</b>, or download the zip. You can also check the file with the SHA-256 checksum published on every release (see below). If Microsoft Defender names a threat instead, don't override it: keep Defender on and tell us the name it shows (<a href="https://github.com/bmjsoftware/YumRam/issues/124">issue 124</a>).</p></details>
   <details><summary>Is it really free? How do you make money?</summary><p>Yes. No trial, no ads, no upsells, no "pro" version holding features back. BMJ Software is funded by people who choose to <a href="#support">support us</a>.</p></details>
   <details><summary>Does YUMRAM collect my data?</summary><p>No. There's no tracking or analytics. Our <a href="../privacy.html">privacy policy</a> lists every website YUMRAM contacts (like the update check) and exactly what is sent.</p></details>
   <details><summary>Will it make my PC faster?</summary><p>If your PC runs low on available memory or a background program steals CPU, yes, and YUMRAM shows you measured results instead of guesses. If your PC already has plenty of free memory, YUMRAM will tell you that too.</p></details>
